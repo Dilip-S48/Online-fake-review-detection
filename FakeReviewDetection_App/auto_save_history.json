@@ -1,0 +1,38 @@
+[
+  {
+    "text": "good",
+    "result": "GENUINE",
+    "confidence": 0.9752787947654724,
+    "timestamp": "2026-06-02 18:39:09"
+  },
+  {
+    "text": "did not like",
+    "result": "FAKE",
+    "confidence": 0.6046798229217529,
+    "timestamp": "2026-06-02 18:39:09"
+  },
+  {
+    "text": "bad",
+    "result": "FAKE",
+    "confidence": 0.8839842081069946,
+    "timestamp": "2026-06-02 18:39:09"
+  },
+  {
+    "timestamp": "2026-06-02 18:39:44",
+    "text": "good",
+    "result": "GENUINE",
+    "confidence": 0.9752787947654724
+  },
+  {
+    "timestamp": "2026-06-02 18:39:55",
+    "text": "bad",
+    "result": "FAKE",
+    "confidence": 0.8839842081069946
+  },
+  {
+    "timestamp": "2026-06-02 18:40:08",
+    "text": "not like\n",
+    "result": "NEUTRAL",
+    "confidence": 0.6331542134284973
+  }
+]
